@@ -2,7 +2,7 @@ export const STORE_CONFIG = {
   // Replace with your real WhatsApp number in international format without + (e.g., 972501234567)
   whatsappNumber: '972500000000',
   // Paste your Google Apps Script Web App URL here to log every order automatically to Google Sheets
-  googleSheetsWebhookUrl: ''
+  googleSheetsWebhookUrl: 'https://script.google.com/macros/s/AKfycbzVw925OMC9rWdsqx86f1Hn05X5T84FRQzSBnmV7-uh9fxwte_EuLXdm3qEKLPL02Rd/exec'
 };
 
 export const CURRENCY_RATES = {
