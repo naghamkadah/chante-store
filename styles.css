@@ -1103,6 +1103,17 @@ a {
   border-color: var(--ink);
 }
 
+.secure-badge {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 11px;
+  color: var(--ink-muted);
+  background: var(--surface);
+  padding: 9px 12px;
+  border: 1px solid var(--border);
+}
+
 /* RTL Support for Arabic & Hebrew */
 [dir="rtl"] .bag-drawer {
   right: auto;

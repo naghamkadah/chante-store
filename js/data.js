@@ -2,7 +2,9 @@ export const STORE_CONFIG = {
   // Replace with your real WhatsApp number in international format without + (e.g., 972501234567)
   whatsappNumber: '972556839914',
   // Paste your Google Apps Script Web App URL here to log every order automatically to Google Sheets
-  googleSheetsWebhookUrl: 'https://script.google.com/macros/s/AKfycbzVw925OMC9rWdsqx86f1Hn05X5T84FRQzSBnmV7-uh9fxwte_EuLXdm3qEKLPL02Rd/exec'
+  googleSheetsWebhookUrl: 'https://script.google.com/macros/s/AKfycbzVw925OMC9rWdsqx86f1Hn05X5T84FRQzSBnmV7-uh9fxwte_EuLXdm3qEKLPL02Rd/exec',
+  // Paste your PCI-certified hosted checkout URL (Stripe Payment Link, PayPal.me, Tranzila, or Meshulam/Grow)
+  secureCardPaymentUrl: ''
 };
 
 export const CURRENCY_RATES = {

@@ -84,6 +84,7 @@ const el = {
   checkoutSummary: document.getElementById('checkoutSummary'),
   checkoutSuccessSummary: document.getElementById('checkoutSuccessSummary'),
   waFallbackLink: document.getElementById('waFallbackLink'),
+  cardPayFallbackLink: document.getElementById('cardPayFallbackLink'),
   checkoutDoneBtn: document.getElementById('checkoutDoneBtn'),
   custName: document.getElementById('custName'),
   custPhone: document.getElementById('custPhone'),
@@ -619,7 +620,14 @@ function bindEvents() {
     el.checkoutFormView.hidden = true;
     el.checkoutSuccessView.hidden = false;
 
-    window.open(waUrl, '_blank', 'noopener,noreferrer');
+    if (el.custPayment.value === 'card' && STORE_CONFIG.secureCardPaymentUrl) {
+      el.cardPayFallbackLink.href = STORE_CONFIG.secureCardPaymentUrl;
+      el.cardPayFallbackLink.hidden = false;
+      window.open(STORE_CONFIG.secureCardPaymentUrl, '_blank', 'noopener,noreferrer');
+    } else {
+      el.cardPayFallbackLink.hidden = true;
+      window.open(waUrl, '_blank', 'noopener,noreferrer');
+    }
 
     state.bag = [];
     state.promoApplied = false;

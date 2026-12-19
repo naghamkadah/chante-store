@@ -406,11 +406,20 @@
         <label class="form-field">
           <span data-i18n="fieldPayment">Payment Method</span>
           <select id="custPayment" required>
-            <option value="cod" data-i18n="payCod">Cash on Delivery</option>
+            <option value="card" data-i18n="payCard">Credit / Debit Card (Secure SSL)</option>
             <option value="bit" data-i18n="payBit">Bit / PayBox</option>
+            <option value="cod" data-i18n="payCod">Cash on Delivery</option>
             <option value="transfer" data-i18n="payTransfer">Bank Transfer</option>
           </select>
         </label>
+
+        <div class="secure-badge">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <rect x="3" y="11" width="18" height="11" rx="2" ry="2" />
+            <path d="M7 11V7a5 5 0 0 1 10 0v4" />
+          </svg>
+          <span data-i18n="secureBadge">256-bit SSL Encrypted · Card details are never stored on our site</span>
+        </div>
 
         <div class="checkout-summary" id="checkoutSummary"></div>
         <button type="submit" class="btn btn-dark btn-full" id="confirmOrderBtn" data-i18n="confirmOrderBtn">CONFIRM &amp; SEND VIA WHATSAPP</button>
@@ -424,6 +433,7 @@
         Thank you for shopping with CHANTÉ. Your order summary has been recorded and opened in WhatsApp.
       </p>
       <div class="checkout-summary" id="checkoutSuccessSummary"></div>
+      <a id="cardPayFallbackLink" href="#" target="_blank" rel="noreferrer" class="btn btn-dark btn-full" style="margin-bottom:10px" hidden data-i18n="proceedToCardPay">OPEN SECURE CARD PAYMENT</a>
       <a id="waFallbackLink" href="#" target="_blank" rel="noreferrer" class="btn btn-dark btn-full" style="margin-bottom:10px" data-i18n="confirmOrderBtn">CONFIRM &amp; SEND VIA WHATSAPP</a>
       <button type="button" class="btn btn-full" style="border:1px solid var(--border)" id="checkoutDoneBtn" data-i18n="continueShopping">CONTINUE SHOPPING</button>
     </div>
