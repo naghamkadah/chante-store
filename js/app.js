@@ -1,5 +1,5 @@
-import { PRODUCTS, CURRENCY_RATES, STORE_CONFIG } from './data.js';
-import { LANGUAGES, TRANSLATIONS } from './i18n.js';
+import { PRODUCTS, CURRENCY_RATES, STORE_CONFIG } from './data.js?v=2';
+import { LANGUAGES, TRANSLATIONS } from './i18n.js?v=2';
 
 const STORAGE_KEYS = {
   bag: 'chante_bag_v1',
