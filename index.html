@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NÉA — Women's Contemporary Fashion &amp; Tailoring</title>
+  <meta name="description" content="Modern women's clothing, tailored trousers, knitwear, and outerwear. Autumn / Winter '26 Collection." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Top Announcement Bar -->
+  <div class="announcement-bar" id="announcementBar">
+    <span>NEW COLLECTION — AUTUMN / WINTER '26</span>
+    <span class="dot">·</span>
+    <span>COMPLIMENTARY EXPRESS SHIPPING OVER $120</span>
+    <span class="dot">·</span>
+    <span>USE CODE <strong>WELCOME10</strong> FOR 10% OFF</span>
+  </div>
+
+  <!-- Sticky Header -->
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner">
+      <div class="header-left">
+        <button class="icon-btn mobile-menu-btn" id="mobileMenuBtn" aria-label="Open menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <line x1="3" y1="7" x2="21" y2="7" />
+            <line x1="3" y1="12" x2="21" y2="12" />
+            <line x1="3" y1="17" x2="21" y2="17" />
+          </svg>
+        </button>
+        <nav class="main-nav" aria-label="Primary Navigation">
+          <a href="#catalog" class="nav-link" data-filter="all">NEW IN</a>
+          <a href="#catalog" class="nav-link" data-filter="trousers">TROUSERS</a>
+          <a href="#catalog" class="nav-link" data-filter="tops">TOPS &amp; KNITS</a>
+          <a href="#catalog" class="nav-link" data-filter="dresses">DRESSES</a>
+          <a href="#catalog" class="nav-link" data-filter="outerwear">OUTERWEAR</a>
+          <a href="#editorial" class="nav-link">EDITORIAL</a>
+        </nav>
+      </div>
+
+      <a href="#" class="brand-logo" aria-label="NÉA Home">NÉA</a>
+
+      <div class="header-right">
+        <button class="icon-btn search-toggle-btn" id="searchToggleBtn" aria-label="Search">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <circle cx="11" cy="11" r="7" />
+            <line x1="16.5" y1="16.5" x2="21" y2="21" />
+          </svg>
+          <span class="btn-label">SEARCH</span>
+        </button>
+
+        <div class="currency-wrap">
+          <select id="currencySelect" class="currency-select" aria-label="Currency">
+            <option value="USD">USD $</option>
+            <option value="EUR">EUR €</option>
+            <option value="ILS">ILS ₪</option>
+          </select>
+        </div>
+
+        <button class="icon-btn" id="wishlistBtn" aria-label="Wishlist">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M12 21s-7.5-4.8-9.5-9C1 8.5 3.3 5 6.8 5c2 0 3.7 1.1 5.2 2.9C13.5 6.1 15.2 5 17.2 5 20.7 5 23 8.5 21.5 12c-2 4.2-9.5 9-9.5 9z" />
+          </svg>
+          <span class="badge-count" id="wishlistCount">0</span>
+        </button>
+
+        <button class="icon-btn bag-btn" id="bagBtn" aria-label="Shopping Bag">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M6 7h12l1 13H5L6 7z" />
+            <path d="M9 7V5a3 3 0 0 1 6 0v2" />
+          </svg>
+          <span class="btn-label">BAG (<span id="bagCount">0</span>)</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Expandable Search Bar -->
+    <div class="search-drawer" id="searchDrawer" hidden>
+      <div class="search-drawer-inner">
+        <input
+          type="search"
+          id="searchInput"
+          class="search-input"
+          placeholder="Search trousers, blazers, satin dresses, linen..."
+          autocomplete="off"
+        />
+        <button class="search-clear-btn" id="searchCloseBtn" aria-label="Close search">ESC</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="drawer-backdrop" id="mobileMenuBackdrop" hidden></div>
+  <aside class="mobile-drawer" id="mobileDrawer" aria-label="Mobile Navigation" hidden>
+    <div class="mobile-drawer-header">
+      <span class="brand-logo-sm">NÉA</span>
+      <button class="close-btn" id="mobileMenuClose" aria-label="Close menu">&times;</button>
+    </div>
+    <nav class="mobile-nav-links">
+      <a href="#catalog" class="mobile-nav-link" data-filter="all">NEW IN</a>
+      <a href="#catalog" class="mobile-nav-link" data-filter="trousers">TROUSERS &amp; DENIM</a>
+      <a href="#catalog" class="mobile-nav-link" data-filter="tops">TOPS &amp; KNITS</a>
+      <a href="#catalog" class="mobile-nav-link" data-filter="dresses">DRESSES</a>
+      <a href="#catalog" class="mobile-nav-link" data-filter="outerwear">OUTERWEAR &amp; BLAZERS</a>
+      <a href="#editorial" class="mobile-nav-link">THE EDITORIAL</a>
+    </nav>
+  </aside>
+
+  <main>
+    <!-- Full-Bleed Editorial Hero -->
+    <section class="hero-section">
+      <div class="hero-media">
+        <img src="assets/images/hero-campaign.jpg" alt="NÉA Autumn Winter Campaign — Tailored Wool Blazer and Wide-Leg Trousers" class="hero-img" />
+        <div class="hero-scrim"></div>
+      </div>
+      <div class="hero-content">
+        <p class="hero-eyebrow">AUTUMN / WINTER &rsquo;26 CAMPAIGN</p>
+        <h1 class="hero-title">The Tailored<br /><em>Silhouette</em></h1>
+        <p class="hero-subtitle">Fluid wide-leg trousers, structured wool outerwear, and effortless everyday essentials.</p>
+        <div class="hero-actions">
+          <a href="#catalog" class="btn btn-light" data-filter-trigger="all">EXPLORE COLLECTION</a>
+          <a href="#catalog" class="btn btn-outline-light" data-filter-trigger="trousers">SHOP TROUSERS</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Dual Editorial Split Banner -->
+    <section class="editorial-split">
+      <a href="#catalog" class="split-card" data-filter-trigger="trousers">
+        <div class="split-img-wrap">
+          <img src="assets/images/trousers-wide-black.jpg" alt="Wide-Leg Tailored Trousers" loading="lazy" />
+        </div>
+        <div class="split-caption">
+          <span class="split-kicker">ESSENTIALS</span>
+          <h2>Wide-Leg &amp; Pleated Trousers</h2>
+          <span class="split-link">SHOP NOW</span>
+        </div>
+      </a>
+      <a href="#catalog" class="split-card" data-filter-trigger="outerwear">
+        <div class="split-img-wrap">
+          <img src="assets/images/trench-coat-stone.jpg" alt="Tailored Coats and Blazers" loading="lazy" />
+        </div>
+        <div class="split-caption">
+          <span class="split-kicker">OUTERWEAR EDIT</span>
+          <h2>Coats, Trenches &amp; Blazers</h2>
+          <span class="split-link">DISCOVER</span>
+        </div>
+      </a>
+    </section>
+
+    <!-- Product Catalog Section -->
+    <section class="catalog-section" id="catalog">
+      <div class="catalog-toolbar">
+        <div class="category-tabs" role="tablist" aria-label="Product categories">
+          <button class="cat-tab active" data-category="all" role="tab" aria-selected="true">ALL</button>
+          <button class="cat-tab" data-category="trousers" role="tab" aria-selected="false">TROUSERS &amp; DENIM</button>
+          <button class="cat-tab" data-category="tops" role="tab" aria-selected="false">TOPS &amp; KNITS</button>
+          <button class="cat-tab" data-category="dresses" role="tab" aria-selected="false">DRESSES</button>
+          <button class="cat-tab" data-category="outerwear" role="tab" aria-selected="false">OUTERWEAR</button>
+        </div>
+
+        <div class="catalog-controls">
+          <span class="item-count" id="itemCount">8 PIECES</span>
+          <select id="sortSelect" class="sort-select" aria-label="Sort products">
+            <option value="featured">SORT: FEATURED</option>
+            <option value="price-asc">PRICE: LOW TO HIGH</option>
+            <option value="price-desc">PRICE: HIGH TO LOW</option>
+            <option value="newest">NEWEST FIRST</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="product-grid" id="productGrid">
+        <!-- Rendered dynamically by js/app.js -->
+      </div>
+
+      <div class="empty-state" id="emptyState" hidden>
+        <p>No pieces match your current filter or search.</p>
+        <button class="btn btn-dark" id="resetFiltersBtn">VIEW ALL PIECES</button>
+      </div>
+    </section>
+
+    <!-- Editorial Feature Banner -->
+    <section class="story-section" id="editorial">
+      <div class="story-grid">
+        <div class="story-media">
+          <img src="assets/images/dress-satin-champagne.jpg" alt="Evening Satin &amp; Minimalist Silhouettes" loading="lazy" />
+        </div>
+        <div class="story-copy">
+          <p class="story-kicker">NÉA ATELIER · CAPSULE 04</p>
+          <h2 class="story-title">Designed for<br /><em>Quiet Movement</em></h2>
+          <p class="story-text">
+            Every silhouette begins with natural, breathable fabrics—Italian virgin wool, washed European linen, and bias-cut mulberry silk. Cut for an elongated line that transitions seamlessly from morning meetings to evening dinners.
+          </p>
+          <div class="story-stats">
+            <div>
+              <strong>100%</strong>
+              <span>Natural &amp; Certified Fibers</span>
+            </div>
+            <div>
+              <strong>XS – XL</strong>
+              <span>Inclusive Tailored Fit</span>
+            </div>
+          </div>
+          <a href="#catalog" class="btn btn-dark" data-filter-trigger="dresses">SHOP THE CAPSULE</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Minimalist Footer -->
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div class="footer-newsletter">
+        <h3 class="footer-heading">JOIN THE NÉA LIST</h3>
+        <p class="footer-sub">Receive early access to seasonal lookbooks, restocks, and private sales.</p>
+        <form class="newsletter-form" id="newsletterForm">
+          <input type="email" id="newsletterEmail" placeholder="Enter your email address" required />
+          <button type="submit">SUBSCRIBE</button>
+        </form>
+        <p class="newsletter-msg" id="newsletterMsg" hidden></p>
+      </div>
+
+      <div class="footer-col">
+        <h4 class="footer-col-title">COLLECTIONS</h4>
+        <ul>
+          <li><a href="#catalog" data-filter-trigger="all">New Arrivals</a></li>
+          <li><a href="#catalog" data-filter-trigger="trousers">Tailored Trousers</a></li>
+          <li><a href="#catalog" data-filter-trigger="outerwear">Blazers &amp; Coats</a></li>
+          <li><a href="#catalog" data-filter-trigger="dresses">Evening &amp; Satin</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4 class="footer-col-title">CLIENT CARE</h4>
+        <ul>
+          <li><a href="#catalog" id="openSizeGuideFooter">Size &amp; Fit Guide</a></li>
+          <li><a href="#catalog">Shipping &amp; Returns</a></li>
+          <li><a href="#catalog">Track Your Order</a></li>
+          <li><a href="#catalog">Contact Atelier</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4 class="footer-col-title">FOLLOW US</h4>
+        <ul>
+          <li><a href="https://instagram.com" target="_blank" rel="noreferrer">Instagram</a></li>
+          <li><a href="https://tiktok.com" target="_blank" rel="noreferrer">TikTok</a></li>
+          <li><a href="https://pinterest.com" target="_blank" rel="noreferrer">Pinterest</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>&copy; 2026 NÉA ATELIER. ALL RIGHTS RESERVED.</span>
+      <span>WOMEN&rsquo;S CONTEMPORARY READY-TO-WEAR</span>
+    </div>
+  </footer>
+
+  <!-- Shopping Bag Slide-Over Drawer -->
+  <div class="drawer-backdrop" id="bagBackdrop" hidden></div>
+  <aside class="bag-drawer" id="bagDrawer" aria-label="Shopping Bag" hidden>
+    <div class="bag-header">
+      <h3>SHOPPING BAG (<span id="bagDrawerCount">0</span>)</h3>
+      <button class="close-btn" id="bagCloseBtn" aria-label="Close bag">&times;</button>
+    </div>
+
+    <div class="shipping-meter">
+      <p id="shippingText">Add $120.00 more for complimentary express shipping</p>
+      <div class="shipping-bar-track">
+        <div class="shipping-bar-fill" id="shippingBarFill" style="width: 0%"></div>
+      </div>
+    </div>
+
+    <div class="bag-items" id="bagItemsContainer">
+      <!-- Bag items rendered dynamically -->
+    </div>
+
+    <div class="bag-footer" id="bagFooter" hidden>
+      <div class="promo-row">
+        <input type="text" id="promoInput" placeholder="Promo code (try WELCOME10)" />
+        <button type="button" id="applyPromoBtn">APPLY</button>
+      </div>
+      <p class="promo-feedback" id="promoFeedback" hidden></p>
+
+      <div class="summary-line">
+        <span>SUBTOTAL</span>
+        <span id="bagSubtotal">$0.00</span>
+      </div>
+      <div class="summary-line discount-line" id="discountRow" hidden>
+        <span>PROMO (WELCOME10)</span>
+        <span id="bagDiscount">-$0.00</span>
+      </div>
+      <div class="summary-line total-line">
+        <span>ESTIMATED TOTAL</span>
+        <span id="bagTotal">$0.00</span>
+      </div>
+
+      <button class="btn btn-dark btn-full" id="checkoutBtn">PROCEED TO CHECKOUT</button>
+    </div>
+  </aside>
+
+  <!-- Product Quick-View Modal -->
+  <div class="modal-backdrop" id="productModalBackdrop" hidden></div>
+  <div class="product-modal" id="productModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <button class="modal-close" id="modalCloseBtn" aria-label="Close product details">&times;</button>
+    <div class="modal-grid">
+      <div class="modal-image-wrap">
+        <img id="modalImage" src="" alt="" />
+      </div>
+      <div class="modal-details">
+        <p class="modal-category" id="modalCategory"></p>
+        <h2 class="modal-title" id="modalTitle"></h2>
+        <p class="modal-price" id="modalPrice"></p>
+        <p class="modal-desc" id="modalDesc"></p>
+
+        <div class="modal-option-group">
+          <div class="option-label-row">
+            <span>COLOR: <strong id="modalColorName"></strong></span>
+          </div>
+          <div class="swatch-row" id="modalSwatches"></div>
+        </div>
+
+        <div class="modal-option-group">
+          <div class="option-label-row">
+            <span>SELECT SIZE</span>
+            <button type="button" class="text-link-btn" id="toggleSizeChartBtn">Size Guide</button>
+          </div>
+          <div class="size-grid" id="modalSizes"></div>
+          <div class="size-chart-box" id="sizeChartBox" hidden>
+            <table>
+              <thead>
+                <tr><th>Size</th><th>EU</th><th>Waist (cm)</th><th>Hip (cm)</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>XS</td><td>34</td><td>62–65</td><td>88–91</td></tr>
+                <tr><td>S</td><td>36</td><td>66–69</td><td>92–95</td></tr>
+                <tr><td>M</td><td>38</td><td>70–74</td><td>96–100</td></tr>
+                <tr><td>L</td><td>40</td><td>75–80</td><td>101–106</td></tr>
+                <tr><td>XL</td><td>42</td><td>81–86</td><td>107–112</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <button class="btn btn-dark btn-full" id="modalAddToBagBtn">ADD TO BAG</button>
+
+        <div class="modal-meta">
+          <p><strong>COMPOSITION:</strong> <span id="modalFabric"></span></p>
+          <p><strong>CARE:</strong> <span id="modalCare"></span></p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Checkout Confirmation Toast / Modal -->
+  <div class="modal-backdrop" id="checkoutModalBackdrop" hidden></div>
+  <div class="checkout-modal" id="checkoutModal" role="dialog" aria-modal="true" hidden>
+    <button class="modal-close" id="checkoutCloseBtn" aria-label="Close checkout">&times;</button>
+    <p class="story-kicker">ORDER PREVIEW</p>
+    <h2>Thank You for Your Order</h2>
+    <p class="checkout-note">
+      This is the interactive NÉA prototype. Next, we can connect a real payment gateway (Stripe / PayPal), Arabic &amp; English bilingual switching, and your custom product catalog.
+    </p>
+    <div class="checkout-summary" id="checkoutSummary"></div>
+    <button class="btn btn-dark btn-full" id="checkoutDoneBtn">CONTINUE SHOPPING</button>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
