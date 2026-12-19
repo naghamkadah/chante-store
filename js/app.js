@@ -529,7 +529,7 @@ function bindEvents() {
   el.newsletterForm.addEventListener('submit', (e) => {
     e.preventDefault();
     el.newsletterMsg.hidden = false;
-    el.newsletterMsg.textContent = `Thank you — ${el.newsletterEmail.value} is on the NÉA list.`;
+    el.newsletterMsg.textContent = `Thank you — ${el.newsletterEmail.value} is on the CHANTÉ list.`;
     el.newsletterEmail.value = '';
   });
 

@@ -1,4 +1,4 @@
-# NÉA ATELIER — Contemporary Women's Fashion Storefront
+# CHANTÉ ATELIER — Contemporary Women's Fashion Storefront
 
 A modern, minimalist women's fashion e-commerce storefront inspired by Zara and Mango, built with clean HTML5, CSS3, and modular ES6 JavaScript.
 
