@@ -13,7 +13,7 @@
   --accent: #111111;
   --danger: #a32a2a;
   --font-serif: 'Cormorant Garamond', Georgia, serif;
-  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-sans: 'Inter', 'Noto Sans Arabic', 'Heebo', -apple-system, BlinkMacSystemFont, sans-serif;
   --header-h: 64px;
   --transition: 0.25s cubic-bezier(0.22, 1, 0.36, 1);
 }
@@ -1071,6 +1071,63 @@ a {
   padding: 16px;
   margin-bottom: 20px;
   font-size: 12px;
+}
+
+.checkout-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  font-size: 11px;
+  letter-spacing: 0.06em;
+  color: var(--ink-muted);
+}
+
+.form-field input,
+.form-field select {
+  border: 1px solid var(--border);
+  padding: 10px 12px;
+  font-size: 13px;
+  color: var(--ink);
+  background: var(--bg);
+  outline: none;
+}
+
+.form-field input:focus,
+.form-field select:focus {
+  border-color: var(--ink);
+}
+
+/* RTL Support for Arabic & Hebrew */
+[dir="rtl"] .bag-drawer {
+  right: auto;
+  left: 0;
+  box-shadow: 8px 0 32px rgba(0, 0, 0, 0.12);
+}
+
+[dir="rtl"] .mobile-drawer {
+  left: auto;
+  right: 0;
+}
+
+[dir="rtl"] .modal-close {
+  right: auto;
+  left: 16px;
+}
+
+[dir="rtl"] .product-badge {
+  left: auto;
+  right: 10px;
+}
+
+[dir="rtl"] .wishlist-card-btn {
+  right: auto;
+  left: 10px;
 }
 
 .modal-close {
